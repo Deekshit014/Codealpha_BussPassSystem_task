@@ -1,0 +1,53 @@
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# VSCode settings & launch files
+.vscode/
+launch.json
+tasks.json
+
+# Docker artifacts
+*.pid
+*.log
+*.sock
+
+# Local database or volume mounts
+data/
+db_data/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Node.js (for k6 or frontend if added)
+node_modules/
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter / notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ignore local overrides
+*.local
